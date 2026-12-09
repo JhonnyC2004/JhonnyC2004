@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 190" width="410" height="190" role="img" aria-labelledby="lgTitle lgDesc">
+  <title id="lgTitle">Lenguajes de Jhonny Coello por volumen de código</title>
+  <desc id="lgDesc">TypeScript 72.7 por ciento, Java 23 por ciento, CSS 3.2 por ciento, JavaScript 1 por ciento y HTML 0.1 por ciento, calculado sobre repositorios públicos sin forks.</desc>
+
+  <rect x="0.5" y="0.5" width="409" height="189" rx="12" fill="#1c1917" stroke="#44403c"/>
+  <line x1="26" y1="40" x2="384" y2="40" stroke="#292524"/>
+
+  <circle cx="28" cy="24" r="3" fill="#d97706"/>
+  <text x="40" y="28" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="2" fill="#a8a29e">STACK · POR VOLUMEN</text>
+
+  <text x="26" y="66" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" fill="#f5f5f4">TypeScript</text>
+  <rect x="120" y="57" width="200" height="5" rx="2.5" fill="#292524"/>
+  <rect x="120" y="57" width="145.4" height="5" rx="2.5" fill="#f59e0b"/>
+  <text x="384" y="66" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#d97706">72.7</text>
+
+  <text x="26" y="90" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" fill="#f5f5f4">Java</text>
+  <rect x="120" y="81" width="200" height="5" rx="2.5" fill="#292524"/>
+  <rect x="120" y="81" width="46" height="5" rx="2.5" fill="#d97706"/>
+  <text x="384" y="90" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#a8a29e">23.0</text>
+
+  <text x="26" y="114" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" fill="#f5f5f4">CSS</text>
+  <rect x="120" y="105" width="200" height="5" rx="2.5" fill="#292524"/>
+  <rect x="120" y="105" width="6.4" height="5" rx="2.5" fill="#b45309"/>
+  <text x="384" y="114" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#78716c">3.2</text>
+
+  <text x="26" y="138" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" fill="#f5f5f4">JavaScript</text>
+  <rect x="120" y="129" width="200" height="5" rx="2.5" fill="#292524"/>
+  <rect x="120" y="129" width="4" height="5" rx="2.5" fill="#92400e"/>
+  <text x="384" y="138" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#78716c">1.0</text>
+
+  <text x="26" y="162" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" fill="#f5f5f4">HTML</text>
+  <rect x="120" y="153" width="200" height="5" rx="2.5" fill="#292524"/>
+  <rect x="120" y="153" width="4" height="5" rx="2.5" fill="#78716c"/>
+  <text x="384" y="162" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" fill="#78716c">0.1</text>
+
+  <line x1="26" y1="174" x2="384" y2="174" stroke="#292524"/>
+  <text x="26" y="186" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8" letter-spacing="1" fill="#57534e">kb de código público · sin forks</text>
+  <text x="384" y="186" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8" letter-spacing="1" fill="#57534e">DIC 2026</text>
+</svg>

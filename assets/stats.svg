@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 190" width="410" height="190" role="img" aria-labelledby="stTitle stDesc">
+  <title id="stTitle">GitHub de Jhonny Coello en números</title>
+  <desc id="stDesc">Instantánea de diciembre de 2026: cinco repositorios públicos, tres estrellas, cinco lenguajes y presencia en GitHub desde 2023.</desc>
+
+  <rect x="0.5" y="0.5" width="409" height="189" rx="12" fill="#1c1917" stroke="#44403c"/>
+  <line x1="26" y1="40" x2="384" y2="40" stroke="#292524"/>
+
+  <circle cx="28" cy="24" r="3" fill="#d97706"/>
+  <text x="40" y="28" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="2" fill="#a8a29e">GITHUB · INSTANTÁNEA</text>
+
+  <text x="26" y="82" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#f5f5f4">05</text>
+  <text x="26" y="100" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.5" letter-spacing="1.2" fill="#a8a29e">REPOS PÚBLICOS</text>
+
+  <text x="214" y="82" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#d97706">03</text>
+  <text x="214" y="100" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.5" letter-spacing="1.2" fill="#a8a29e">ESTRELLAS</text>
+
+  <text x="26" y="142" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#f5f5f4">05</text>
+  <text x="26" y="160" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.5" letter-spacing="1.2" fill="#a8a29e">LENGUAJES</text>
+
+  <text x="214" y="142" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#f5f5f4">2023</text>
+  <text x="214" y="160" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.5" letter-spacing="1.2" fill="#a8a29e">EN GITHUB DESDE</text>
+
+  <line x1="26" y1="174" x2="384" y2="174" stroke="#292524"/>
+  <text x="26" y="186" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8" letter-spacing="1" fill="#57534e">manual · dic 2026</text>
+  <text x="384" y="186" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8" letter-spacing="1" fill="#57534e">GYE · EC</text>
+</svg>

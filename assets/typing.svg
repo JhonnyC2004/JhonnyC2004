@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 126" width="780" height="126" role="img" aria-labelledby="tyTitle tyDesc">
+  <title id="tyTitle">Notas de trabajo de Jhonny Coello</title>
+  <desc id="tyDesc">Tres frases que se escriben en bucle: la arquitectura es el arte de lo inevitable; primero la forma, el resto es consecuencia; el café no resuelve bugs, pero los hace negociables.</desc>
+
+  <defs>
+    <clipPath id="ty-clip1" clipPathUnits="userSpaceOnUse">
+      <rect class="ty-r1" x="0" y="44" width="480" height="32"/>
+    </clipPath>
+    <clipPath id="ty-clip2" clipPathUnits="userSpaceOnUse">
+      <rect class="ty-r2" x="0" y="70" width="480" height="32"/>
+    </clipPath>
+    <clipPath id="ty-clip3" clipPathUnits="userSpaceOnUse">
+      <rect class="ty-r3" x="0" y="96" width="480" height="32"/>
+    </clipPath>
+    <style>
+      .ty-code {
+        font-family: ui-monospace, "SFMono-Regular", "Cascadia Mono", Consolas, monospace;
+        font-size: 13px;
+        letter-spacing: 0;
+        fill: #f5f5f4;
+      }
+      .ty-prompt { fill: #d97706; }
+      .ty-accent { fill: #d97706; }
+      .ty-label {
+        font-family: ui-monospace, "SFMono-Regular", "Cascadia Mono", Consolas, monospace;
+        font-size: 10px;
+        letter-spacing: 1.6px;
+        fill: #a8a29e;
+      }
+      .ty-caret { fill: #d97706; animation: ty-blink 1.1s steps(2, end) infinite; }
+      .ty-r1 { animation: ty-type 18s steps(60, end) infinite; }
+      .ty-r2 { animation: ty-type 18s steps(60, end) 1.2s infinite; }
+      .ty-r3 { animation: ty-type 18s steps(60, end) 2.4s infinite; }
+      @keyframes ty-type {
+        0%, 3%    { transform: translateX(-480px); }
+        23%, 93%  { transform: translateX(0); }
+        97%, 100% { transform: translateX(-480px); }
+      }
+      @keyframes ty-blink {
+        0%, 49%   { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .ty-r1, .ty-r2, .ty-r3, .ty-caret { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="779" height="125" rx="12" fill="#1c1917" stroke="#44403c"/>
+  <rect x="1.5" y="16" width="3" height="94" rx="1.5" fill="#d97706"/>
+  <line x1="26" y1="38" x2="754" y2="38" stroke="#292524"/>
+
+  <text x="26" y="26" class="ty-label"><tspan fill="#d97706">&gt;_</tspan> notas de trabajo</text>
+  <text x="754" y="26" text-anchor="end" class="ty-label">en español</text>
+
+  <g clip-path="url(#ty-clip1)">
+    <text x="28" y="62" class="ty-code"><tspan class="ty-prompt">›</tspan> La arquitectura es el arte de lo <tspan class="ty-accent">inevitable.</tspan><tspan class="ty-caret">▌</tspan></text>
+  </g>
+  <g clip-path="url(#ty-clip2)">
+    <text x="28" y="88" class="ty-code"><tspan class="ty-prompt">›</tspan> Primero la forma; el resto es <tspan class="ty-accent">consecuencia.</tspan><tspan class="ty-caret">▌</tspan></text>
+  </g>
+  <g clip-path="url(#ty-clip3)">
+    <text x="28" y="114" class="ty-code"><tspan class="ty-prompt">›</tspan> El café no resuelve bugs, pero los hace <tspan class="ty-accent">negociables.</tspan><tspan class="ty-caret">▌</tspan></text>
+  </g>
+</svg>
