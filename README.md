@@ -10,7 +10,8 @@
 
 Desarrollador de software **full-stack & cloud** en Guayaquil, Ecuador. Diseño y construyo productos donde la arquitectura pesa más que el ruido: límites claros, nombres honestos y sistemas que se pueden leer con calma.
 
-Fuera del editor leo a Dostoievski, Kierkegaard y a los estoicos; dibujo interfaces y tomo café. No es una pose: pensar despacio antes de escribir sigue siendo la única optimización que de verdad escala.
+Fuera del editor leo a Dostoievski, Kierkegaard y a los estoicos; dibujo interfaces y tomo café. 
+No es una pose: pensar despacio antes de escribir sigue siendo la única optimización que de verdad escala.
 
 ## Stack
 
@@ -27,7 +28,7 @@ Fuera del editor leo a Dostoievski, Kierkegaard y a los estoicos; dibujo interfa
   <img src="./assets/langs.svg" alt="Lenguajes por volumen de código público" width="49%" />
 </div>
 
-<p align="center"><sub>Instantánea manual de mi GitHub · sin servicios de terceros</sub></p>
+<p align="center"><sub>Instantánea manual de mi GitHub - sin servicios de terceros</sub></p>
 
 ## Contribuciones
 
@@ -35,7 +36,7 @@ Fuera del editor leo a Dostoievski, Kierkegaard y a los estoicos; dibujo interfa
   <img src="https://raw.githubusercontent.com/JhonnyC2004/JhonnyC2004/output/snake.svg" alt="Serpiente animada sobre mi gráfico de contribuciones" width="100%" />
 </div>
 
-<p align="center"><sub>Un día a la vez · actualizado cada 24 horas</sub></p>
+<p align="center"><sub>Un commit a la vez</sub></p>
 
 ## Contacto
 
