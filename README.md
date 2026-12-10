@@ -10,7 +10,7 @@
 
 Desarrollador de software **full-stack & cloud** en Guayaquil, Ecuador. Diseño y construyo productos donde la arquitectura pesa más que el ruido: límites claros, nombres honestos y sistemas que se pueden leer con calma.
 
-Fuera del editor leo a Dostoievski, Kierkegaard y a los estoicos; dibujo interfaces y tomo café. 
+Fuera del editor leo a Dostoievski, Kierkegaard y a los estoicos, dibujo interfaces y tomo café. 
 No es una pose: pensar despacio antes de escribir sigue siendo la única optimización que de verdad escala.
 
 ## Stack
