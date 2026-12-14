@@ -15,11 +15,82 @@ No es una pose: pensar despacio antes de escribir sigue siendo la única optimiz
 
 ## Stack
 
-**Producto** · `TypeScript` `React` `Flutter`
+<div align="center">
 
-**Sistemas** · `Node.js` `PostgreSQL` `AWS` `Docker`
+<table>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <br/>
+      <h3>Sistemas & Cloud</h3>
+      <p>
+        <a href="https://skillicons.dev">
+          <img src="https://skillicons.dev/icons?i=nodejs,postgres,aws,docker" alt="Sistemas y Cloud" />
+        </a>
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Node.js-18181B?style=flat-square&logo=nodedotjs&logoColor=339933" />
+        <img src="https://img.shields.io/badge/PostgreSQL-18181B?style=flat-square&logo=postgresql&logoColor=4169E1" />
+        <img src="https://img.shields.io/badge/AWS-18181B?style=flat-square&logo=amazonaws&logoColor=FF9900" />
+        <img src="https://img.shields.io/badge/Docker-18181B?style=flat-square&logo=docker&logoColor=2496ED" />
+      </p>
+      <br/>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <br/>
+      <h3>Método & Arquitectura</h3>
+      <p>
+        <a href="https://skillicons.dev">
+          <img src="https://skillicons.dev/icons?i=obsidian,markdown,git,github" alt="Método y Arquitectura" />
+        </a>
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Obsidian-18181B?style=flat-square&logo=obsidian&logoColor=7C3AED" />
+        <img src="https://img.shields.io/badge/SDD_%2F_AGENTS.md-18181B?style=flat-square&logo=markdown&logoColor=white" />
+        <img src="https://img.shields.io/badge/Git_Workflows-18181B?style=flat-square&logo=git&logoColor=F05032" />
+      </p>
+      <br/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <br/>
+      <h3>Agentes & IDEs</h3>
+      <p>
+        <a href="https://skillicons.dev">
+          <img src="https://skillicons.dev/icons?i=vscode,github" alt="IDEs y GitHub" />
+        </a>
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Antigravity-18181B?style=flat-square&logo=googlecloud&logoColor=4285F4" />
+        <img src="https://img.shields.io/badge/Claude_Code-18181B?style=flat-square&logo=anthropic&logoColor=D97757" />
+        <img src="https://img.shields.io/badge/Cursor-18181B?style=flat-square&logo=visualstudiocode&logoColor=007ACC" />
+        <img src="https://img.shields.io/badge/OpenCode-18181B?style=flat-square&logo=gnubash&logoColor=4EAA25" />
+        <img src="https://img.shields.io/badge/Copilot-18181B?style=flat-square&logo=githubcopilot&logoColor=white" />
+      </p>
+      <br/>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <br/>
+      <h3>Stack de Producto</h3>
+      <p>
+        <a href="https://skillicons.dev">
+          <img src="https://skillicons.dev/icons?i=ts,react,angular,express,python,java,spring,cs,flutter&perline=5" alt="Stack de Producto" />
+        </a>
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript&logoColor=3178C6" />
+        <img src="https://img.shields.io/badge/React-18181B?style=flat-square&logo=react&logoColor=61DAFB" />
+        <img src="https://img.shields.io/badge/Angular-18181B?style=flat-square&logo=angular&logoColor=DD0031" />
+        <img src="https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=3776AB" />
+        <img src="https://img.shields.io/badge/Java_%2F_Spring-18181B?style=flat-square&logo=springboot&logoColor=6DB33F" />
+        <img src="https://img.shields.io/badge/Flutter-18181B?style=flat-square&logo=flutter&logoColor=02569B" />
+      </p>
+      <br/>
+    </td>
+  </tr>
+</table>
 
-**Método** · `Obsidian`
+</div>
 
 ## En números
 
@@ -38,12 +109,24 @@ No es una pose: pensar despacio antes de escribir sigue siendo la única optimiz
 
 <p align="center"><sub>Un commit a la vez</sub></p>
 
-## Contacto
+<div align="center">
+
+<div align="center">
+
+<div align="center">
+
+<h2>Contacto</h2>
 
 <p>
-  <a href="mailto:jhonnyc2004@outlook.com">jhonnyc2004@outlook.com</a> ·
-  <a href="https://www.linkedin.com/in/jhonny-coello">LinkedIn</a> ·
-  <a href="https://github.com/JhonnyC2004">GitHub</a>
+  <strong>Correo</strong>: <a href="mailto:jhonnyc2004@outlook.com"><code>jhonnyc2004@outlook.com</code></a> ·
+  <strong>LinkedIn</strong>: <a href="https://www.linkedin.com/in/jhonny-coello"><code>in/jhonny-coello</code></a> ·
+  <strong>GitHub</strong>: <a href="https://github.com/JhonnyC2004"><code>@JhonnyC2004</code></a>
 </p>
 
-<div align="center"><sub><em>«El hombre es un ser que se acostumbra a todo.» — Fiódor Dostoievski</em></sub></div>
+<br/>
+
+<blockquote>
+  <sub><em>«El hombre es un ser que se acostumbra a todo.» — Fiódor Dostoievski</em></sub>
+</blockquote>
+
+</div>
