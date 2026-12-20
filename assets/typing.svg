@@ -51,7 +51,7 @@
   <line x1="26" y1="38" x2="754" y2="38" stroke="#292524"/>
 
   <text x="26" y="26" class="ty-label"><tspan fill="#d97706">&gt;_</tspan> notas de trabajo</text>
-  <text x="754" y="26" text-anchor="end" class="ty-label">ES</text>
+  <text x="754" y="26" text-anchor="end" class="ty-label">:D</text>
 
   <g clip-path="url(#ty-clip1)">
     <text x="28" y="62" class="ty-code"><tspan class="ty-prompt">›</tspan> Codificar como quien escribe literatura: con <tspan class="ty-accent">intención.</tspan><tspan class="ty-caret">▌</tspan></text>
