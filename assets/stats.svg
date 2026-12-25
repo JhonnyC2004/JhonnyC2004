@@ -8,13 +8,13 @@
   <circle cx="28" cy="24" r="3" fill="#d97706"/>
   <text x="40" y="28" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="2" fill="#a8a29e">GITHUB · INSTANTÁNEA</text>
 
-  <text x="26" y="82" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#f5f5f4">05</text>
+  <text x="26" y="82" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#f5f5f4">10</text>
   <text x="26" y="100" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.5" letter-spacing="1.2" fill="#a8a29e">REPOS PÚBLICOS</text>
 
-  <text x="214" y="82" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#d97706">03</text>
+  <text x="214" y="82" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#d97706">10</text>
   <text x="214" y="100" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.5" letter-spacing="1.2" fill="#a8a29e">ESTRELLAS</text>
 
-  <text x="26" y="142" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#f5f5f4">05</text>
+  <text x="26" y="142" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#f5f5f4">07</text>
   <text x="26" y="160" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.5" letter-spacing="1.2" fill="#a8a29e">LENGUAJES</text>
 
   <text x="214" y="142" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#f5f5f4">2023</text>
