@@ -13,6 +13,12 @@ Desarrollador de software **full-stack & cloud** en Guayaquil, Ecuador. Diseño 
 Fuera del editor leo a Dostoievski, Kierkegaard y a los estoicos, dibujo interfaces y tomo café. 
 No es una pose: pensar despacio antes de escribir sigue siendo la única optimización que de verdad escala.
 
+<div align="center">
+  <a href="https://jhonnyc2004.github.io/" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/portfolio.svg" alt="Ver portfolio interactivo de Jhonny Coello en jhonnyc2004.github.io" width="100%" />
+  </a>
+</div>
+
 ## Stack
 
 <div align="center">
@@ -118,6 +124,7 @@ No es una pose: pensar despacio antes de escribir sigue siendo la única optimiz
 <h2>Contacto</h2>
 
 <p>
+  <strong>Portfolio</strong>: <a href="https://jhonnyc2004.github.io/"><code>jhonnyc2004.github.io</code></a> ·
   <strong>Correo</strong>: <a href="mailto:jhonnyc2004@outlook.com"><code>jhonnyc2004@outlook.com</code></a> ·
   <strong>LinkedIn</strong>: <a href="https://www.linkedin.com/in/jhonny-coello"><code>in/jhonny-coello</code></a> ·
   <strong>GitHub</strong>: <a href="https://github.com/JhonnyC2004"><code>@JhonnyC2004</code></a>
