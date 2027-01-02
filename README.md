@@ -133,7 +133,7 @@ No es una pose: pensar despacio antes de escribir sigue siendo la única optimiz
 <br/>
 
 <blockquote>
-  <sub><em>«El hombre es un ser que se acostumbra a todo.» — Fiódor Dostoievski</em></sub>
+  <sub><em>«Soy el relojero que ha inventado el mecanismo, porque invierto mi tiempo en que aprendan a medirlo.» — JC</em></sub>
 </blockquote>
 
 </div>
